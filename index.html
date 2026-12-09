@@ -51,10 +51,29 @@
       margin-bottom: 1.5rem;
     }
 
+
     .app-nav {
       display: flex;
+      flex-wrap: wrap;
       gap: 0.45rem;
       margin-bottom: 0.85rem;
+    }
+
+    .app-nav-group {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.35rem;
+      margin-right: 0.35rem;
+    }
+
+    .app-nav-label {
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-right: 0.15rem;
     }
 
     .app-nav a {
@@ -75,6 +94,7 @@
       border-color: var(--accent);
       color: var(--accent);
     }
+
 
     header h1 {
       font-family: "Fraunces", serif;
@@ -432,11 +452,19 @@
   <div class="wrap">
     <header>
       <nav class="app-nav" aria-label="Study apps">
-        <a href="index.html" aria-current="page">Listening</a>
-        <a href="readings.html">Readings</a>
+        <div class="app-nav-group">
+          <span class="app-nav-label">Midterm</span>
+          <a href="index.html" aria-current="page">Listening</a>
+          <a href="readings.html">Readings</a>
+        </div>
+        <div class="app-nav-group">
+          <span class="app-nav-label">Final</span>
+          <a href="final_listening.html">Listening</a>
+          <a href="final_readings.html">Readings</a>
+        </div>
       </nav>
-      <h1>Music Hum Listening</h1>
-      <p>Identify the composer and work from a 30-second clip.</p>
+      <h1>Midterm Listening</h1>
+      <p>Identify the composer and work from a 30-second clip (midterm repertoire).</p>
     </header>
 
     <section class="settings" aria-label="Settings">
